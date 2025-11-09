@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brevexempel</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #dcdcdc; /* Grå bakgrund */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Kalam', cursive;
+        }
+
+        .envelope {
+            background-color: white;
+            width: 400px;
+            height: 250px;
+            border-radius: 15px;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+            position: relative;
+            padding: 3em 2em 1em 4em; /* top right bottom left */
+        }
+
+        .address-line {
+            border-bottom: 1px solid #000;
+            margin-bottom: 0.5em;
+            padding-bottom: 0.2em;
+        }
+
+        .stamp {
+            position: absolute;
+            top: 10px;
+            left: 15px;
+            width: 60px;
+            height: 60px;
+            background-color: #f88;
+            border: 2px solid #fff;
+            box-shadow: 0 0 2px #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="envelope">
+        <div class="stamp"></div>
+        <div class="address-line">Mr. Smith Grey</div>
+        <div class="address-line">81 Lorem Street</div>
+        <div class="address-line">Ipsum</div>
+        <div class="address-line">0123-4567</div>
+        <div class="address-line">Paris</div>
+    </div>
+</body>
+</html>
